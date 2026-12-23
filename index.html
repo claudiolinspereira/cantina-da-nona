@@ -5,15 +5,49 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cantina da Nona</title>
   <style>
-    body { font-family: Arial, sans-serif; background: #fdf6ec; color: #3b2a1a; text-align: center; padding: 40px; }
-    h1 { color: #1f6fb3; }
-    a { background: #25d366; color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; }
+    /* Cores da página: cada cor tem um nome, para usar sem repetir o código */
+    :root {
+      --creme: #fff8ec;
+      --marrom-escuro: #3b2a20;
+      --vermelho: #b3261e;
+      --verde-whatsapp: #25d366; /* somente no botão de pedido */
+      --verde-escuro: #0b2e1a;
+    }
+
+    /* Base: vale para a página toda */
+    body {
+      margin: 0;
+      padding: 40px 16px;
+      background: var(--creme);
+      color: var(--marrom-escuro);
+      font-family: system-ui, sans-serif;
+      font-size: 18px;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    h1 {
+      color: var(--vermelho);
+      font-family: Georgia, serif;
+      line-height: 1.2;
+    }
+
+    /* Botão de pedido pelo WhatsApp */
+    .botao-whatsapp {
+      display: inline-block;
+      padding: 14px 24px;
+      border-radius: 8px;
+      background: var(--verde-whatsapp);
+      color: var(--verde-escuro);
+      font-weight: bold;
+      text-decoration: none;
+    }
   </style>
 </head>
 <body>
   <h1>Cantina da Nona</h1>
   <p>Massas artesanais feitas todos os dias.</p>
   <p>Aberto de terça a domingo, das 11h às 23h.</p>
-  <a href="https://wa.me/5511999999999">Peça pelo WhatsApp</a>
+  <a class="botao-whatsapp" href="https://wa.me/5511999999999">Peça pelo WhatsApp</a>
 </body>
 </html>
