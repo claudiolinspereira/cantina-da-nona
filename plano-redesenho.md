@@ -103,7 +103,7 @@ Cada etapa é conferida no navegador antes do commit, que só é feito a pedido.
 | Etapa | O que fazer | O que conferir | Mensagem de commit | Situação |
 |---|---|---|---|---|
 | 1 | Cores, fontes e botão legível | Título vermelho; texto escuro no botão | "Troquei as cores e as fontes da página" | ✅ Concluída |
-| 2 | Topo com espaço da foto | Botão visível sem rolar no celular | "Montei o topo com o espaço da foto" | Pendente |
+| 2 | Topo com espaço da foto | Botão visível sem rolar no celular | "Montei o topo com o espaço da foto" | ✅ Concluída |
 | 3 | Seção Sobre | História em 2 ou 3 linhas | "Adicionei a história da Nona" | Pendente |
 | 4 | Cardápio | 6 pratos e preços iguais aos do briefing | "Adicionei os destaques do cardápio" | Pendente |
 | 5 | Depoimentos | Etiqueta "Exemplo" em todos os itens | "Adicionei os depoimentos de exemplo" | Pendente |

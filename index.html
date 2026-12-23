@@ -8,7 +8,9 @@
     /* Cores da página: cada cor tem um nome, para usar sem repetir o código */
     :root {
       --creme: #fff8ec;
+      --creme-escuro: #f6e7cc;
       --marrom-escuro: #3b2a20;
+      --marrom-medio: #6b5344;
       --vermelho: #b3261e;
       --verde-whatsapp: #25d366; /* somente no botão de pedido */
       --verde-escuro: #0b2e1a;
@@ -17,7 +19,7 @@
     /* Base: vale para a página toda */
     body {
       margin: 0;
-      padding: 40px 16px;
+      padding: 16px;
       background: var(--creme);
       color: var(--marrom-escuro);
       font-family: system-ui, sans-serif;
@@ -42,12 +44,47 @@
       font-weight: bold;
       text-decoration: none;
     }
+
+    /* Espaço reservado para foto: será trocado por uma imagem com licença */
+    .foto-reservada {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      border: 2px dashed var(--marrom-medio);
+      border-radius: 8px;
+      background: var(--creme-escuro);
+      color: var(--marrom-medio);
+    }
+
+    /* Seção 1: topo */
+    .topo {
+      max-width: 480px; /* não deixa a foto ficar gigante no computador */
+      margin: 0 auto 32px;
+    }
+
+    .foto-topo {
+      aspect-ratio: 4 / 3;
+    }
+
+    .topo h1 {
+      margin: 16px 0 8px;
+    }
+
+    .topo p {
+      margin: 0 0 16px;
+    }
   </style>
 </head>
 <body>
-  <h1>Cantina da Nona</h1>
-  <p>Massas artesanais feitas todos os dias.</p>
+  <!-- Seção 1: topo -->
+  <header class="topo">
+    <div class="foto-reservada foto-topo">foto da cantina</div>
+    <h1>Cantina da Nona</h1>
+    <p>Massas artesanais feitas todos os dias.</p>
+    <a class="botao-whatsapp" href="https://wa.me/5511999999999">Peça pelo WhatsApp</a>
+  </header>
+
   <p>Aberto de terça a domingo, das 11h às 23h.</p>
-  <a class="botao-whatsapp" href="https://wa.me/5511999999999">Peça pelo WhatsApp</a>
 </body>
 </html>
