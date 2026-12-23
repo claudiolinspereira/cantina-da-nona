@@ -24,7 +24,7 @@ Antes de mudar o site, siga o briefing: @briefing.md
 - Depois de alterar a página, diga como eu posso conferir o resultado no navegador.
 - Nomes de arquivos e pastas: minúsculos, sem acento e com hífen no lugar de espaço (ex.: `cardapio-do-dia.html`).
 - O público são clientes de restaurante, quase sempre no celular: pense primeiro na versão para celular (mobile-first).
-- Nunca coloque senhas, chaves de acesso ou dados pessoais no código.
+- Nunca coloque senhas, chaves de acesso ou dados sigilosos (CPF, telefone pessoal, endereço residencial) no código. O nome do desenvolvedor nos créditos é permitido.
 
 ## Convenções
 
