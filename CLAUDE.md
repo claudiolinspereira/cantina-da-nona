@@ -12,6 +12,10 @@ Para ver a página, abra o arquivo no navegador (PowerShell):
 Start-Process index.html
 ```
 
+## Briefing do cliente
+
+Antes de mudar o site, siga o briefing: @briefing.md
+
 ## Como trabalhar comigo
 
 - Sou iniciante e estou aprendendo: responda sempre em português do Brasil e explique o porquê de cada mudança, de forma simples.
